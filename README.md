@@ -18,7 +18,7 @@ The segmentation, RGB-D point cloud, polygon and map fusion nodes of the pipelin
   <img src="assets/overview.png" alt="Point cloud, polygon and DBL-GNG topological graph of mapped objects" width="900" />
 </p>
 
-*Left to right: object point clouds, 2D polygons, DBL-GNG topological graphs (red: nodes, green: edges).*
+*Left to right: object point clouds, 2D polygons, DBL-GNG topological graphs (nodes and edges in the color of the object class).*
 
 ## Setup
 Tested on ROS 2 Humble with Python 3 and NumPy.
